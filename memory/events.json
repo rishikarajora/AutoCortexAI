@@ -1,0 +1,142 @@
+[
+    {
+        "video": "road_video.mp4",
+        "hazard": "Pothole",
+        "risk_score": 94,
+        "severity": "HIGH",
+        "recommendation": "Reduce speed and maintain lane.",
+        "frame": 73,
+        "timestamp": "2026-06-24 10:39:16",
+        "image": "Pothole_road_video_73.jpg"
+    },
+    {
+        "video": "slightcurve_video.mp4",
+        "hazard": "Sharp Curve",
+        "risk_score": 82,
+        "severity": "MEDIUM",
+        "recommendation": "Reduce speed and stabilize steering.",
+        "frame": 122,
+        "timestamp": "2026-06-24 10:39:29",
+        "image": "SharpCurve_slightcurve_video_122.jpg"
+    },
+    {
+        "video": "slightcurve_video.mp4",
+        "hazard": "Sharp Curve",
+        "risk_score": 70,
+        "severity": "MEDIUM",
+        "recommendation": "Reduce speed and stabilize steering.",
+        "frame": 168,
+        "timestamp": "2026-06-24 10:39:31",
+        "image": "SharpCurve_slightcurve_video_168.jpg"
+    },
+    {
+        "video": "waterlogging_video1.mp4",
+        "hazard": "Waterlogging",
+        "risk_score": 98,
+        "severity": "HIGH",
+        "recommendation": "Avoid sudden braking.",
+        "frame": 76,
+        "timestamp": "2026-06-24 10:39:37",
+        "image": "Waterlogging_waterlogging_video1_76.jpg"
+    },
+    {
+        "video": "waterlogging_video2.mp4",
+        "hazard": "Waterlogging",
+        "risk_score": 93,
+        "severity": "HIGH",
+        "recommendation": "Avoid sudden braking.",
+        "frame": 44,
+        "timestamp": "2026-06-24 10:39:43",
+        "image": "Waterlogging_waterlogging_video2_44.jpg"
+    },
+    {
+        "video": "road_video.mp4",
+        "hazard": "Pothole",
+        "risk_score": 86,
+        "severity": "HIGH",
+        "recommendation": "Reduce speed and maintain lane.",
+        "frame": 94,
+        "timestamp": "2026-06-24 14:47:57",
+        "image": "Pothole_road_video_94.jpg"
+    },
+    {
+        "video": "slightcurve_video.mp4",
+        "hazard": "Sharp Curve",
+        "risk_score": 73,
+        "severity": "MEDIUM",
+        "recommendation": "Reduce speed and stabilize steering.",
+        "frame": 72,
+        "timestamp": "2026-06-24 14:48:07",
+        "image": "SharpCurve_slightcurve_video_72.jpg"
+    },
+    {
+        "video": "slightcurve_video.mp4",
+        "hazard": "Sharp Curve",
+        "risk_score": 71,
+        "severity": "MEDIUM",
+        "recommendation": "Reduce speed and stabilize steering.",
+        "frame": 164,
+        "timestamp": "2026-06-24 14:48:11",
+        "image": "SharpCurve_slightcurve_video_164.jpg"
+    },
+    {
+        "video": "slightcurve_video.mp4",
+        "hazard": "Sharp Curve",
+        "risk_score": 72,
+        "severity": "MEDIUM",
+        "recommendation": "Reduce speed and stabilize steering.",
+        "frame": 199,
+        "timestamp": "2026-06-24 14:48:13",
+        "image": "SharpCurve_slightcurve_video_199.jpg"
+    },
+    {
+        "video": "waterlogging_video1.mp4",
+        "hazard": "Waterlogging",
+        "risk_score": 90,
+        "severity": "HIGH",
+        "recommendation": "Avoid sudden braking.",
+        "frame": 51,
+        "timestamp": "2026-06-24 14:48:16",
+        "image": "Waterlogging_waterlogging_video1_51.jpg"
+    },
+    {
+        "video": "waterlogging_video1.mp4",
+        "hazard": "Waterlogging",
+        "risk_score": 99,
+        "severity": "HIGH",
+        "recommendation": "Avoid sudden braking.",
+        "frame": 139,
+        "timestamp": "2026-06-24 14:48:20",
+        "image": "Waterlogging_waterlogging_video1_139.jpg"
+    },
+    {
+        "video": "waterlogging_video2.mp4",
+        "hazard": "Waterlogging",
+        "risk_score": 99,
+        "severity": "HIGH",
+        "recommendation": "Avoid sudden braking.",
+        "frame": 43,
+        "timestamp": "2026-06-24 14:48:24",
+        "image": "Waterlogging_waterlogging_video2_43.jpg"
+    },
+    {
+        "video": "waterlogging_video2.mp4",
+        "hazard": "Waterlogging",
+        "risk_score": 90,
+        "severity": "HIGH",
+        "recommendation": "Avoid sudden braking.",
+        "frame": 77,
+        "timestamp": "2026-06-24 14:48:25",
+        "image": "Waterlogging_waterlogging_video2_77.jpg"
+    },
+    {
+        "video": "waterlogging_video2.mp4",
+        "hazard": "Waterlogging",
+        "risk_score": 96,
+        "severity": "HIGH",
+        "recommendation": "Avoid sudden braking.",
+        "frame": 128,
+        "timestamp": "2026-06-24 14:48:27",
+        "image": "Waterlogging_waterlogging_video2_128.jpg"
+    }
+]

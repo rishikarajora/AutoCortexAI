@@ -1,0 +1,23 @@
+[
+    {
+        "hazard": "Pothole",
+        "risk_score": 94,
+        "frame": 45,
+        "time": "2026-06-22 22:29:16",
+        "image": "hazard_45.jpg"
+    },
+    {
+        "hazard": "Waterlogging",
+        "risk_score": 78,
+        "frame": 82,
+        "time": "2026-06-22 22:29:18",
+        "image": "hazard_82.jpg"
+    },
+    {
+        "hazard": "Broken Road",
+        "risk_score": 82,
+        "frame": 124,
+        "time": "2026-06-22 22:29:20",
+        "image": "hazard_124.jpg"
+    }
+]
