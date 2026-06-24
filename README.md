@@ -255,3 +255,9 @@ AutoCortex AI Prototype
 Edge AI • Connected Vehicles • Predictive Road Safety
 
 Built for innovation, intelligent transportation, and future mobility systems.
+
+## 🌐 Live Demo
+
+🚀 Streamlit Dashboard
+
+[Open AutoCortex AI Dashboard](https://autocortexai-3vvjixkxh8fcmgh2xpfzwv.streamlit.app/)
