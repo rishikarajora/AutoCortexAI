@@ -261,3 +261,4 @@ Built for innovation, intelligent transportation, and future mobility systems.
 🚀 Streamlit Dashboard
 
 [Open AutoCortex AI Dashboard](https://autocortexai-3vvjixkxh8fcmgh2xpfzwv.streamlit.app/)
+Prototype (https://mold-crush-86739519.figma.site/)
